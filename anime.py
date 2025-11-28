@@ -1,7 +1,7 @@
-best_anime = "Naruto"
+best_anime = "Naruto from RIGHT"
 year = 2002
-rating = 9.0
+right_note = "edited in right branch"
 
 print("Best_anime: ", best_anime)
 print("Release year: ", year)
-print("Rating: ", rating)
+print("Right note: ", right_note)
