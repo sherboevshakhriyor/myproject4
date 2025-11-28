@@ -1,9 +1,7 @@
-best_anime = "Naruto"
+best_anime = "Naruto on MAIN v5"
 year = 2002
-rating = 9.0
-author = "Masashi Kishimoto"
+rating = 9.5
 
 print("Best_anime: ", best_anime)
 print("Release year: ", year)
 print("Rating: ", rating)
-print("Author: ", author)
